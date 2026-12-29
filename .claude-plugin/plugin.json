@@ -1,0 +1,21 @@
+{
+  "name": "business-plan-skills",
+  "description": "Writing a business plan, from a lean canvas and TAM SAM SOM market size to startup costs, sales forecasts, break-even and a pitch deck. 19 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/business-plan-skills/",
+  "repository": "https://github.com/asimcreative/business-plan-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "business-plan",
+    "business-plan-template",
+    "business-planning"
+  ]
+}

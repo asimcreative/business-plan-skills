@@ -1,0 +1,85 @@
+{
+  "name": "business-plan-skills",
+  "title": "Business Plan Skills",
+  "headline": "writing a business plan, from a lean canvas and TAM SAM SOM market size to startup costs, sales forecasts, break-even and a pitch deck",
+  "description": "Business plan agent skills: lean canvas, TAM SAM SOM, forecasts, pitch",
+  "intro": "Business Plan Skills is a free, open-source collection of 19 agent skills that help you write a business plan: a lean canvas, TAM, SAM and SOM market sizing with real sources, startup costs, a sales forecast and financial projections, break-even, a plan for a bank loan and a pitch deck, plus a strict review before you send it. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one planning task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For first-time founders, small business owners, students and advisers who need a plan that a bank, investor, grant panel or their own team can rely on. You get skills that test the idea before the writing starts, count the market from real buyers with cited sources, build the forecast from drivers instead of growth percentages, shape the plan for its actual reader and review it the way a demanding assessor would. The skills never invent statistics, and they leave sending, signing and applying to you.",
+  "notice": "These skills help you plan and write. They are not financial, legal, tax or investment advice, and no plan or forecast can promise that a business will succeed or that funding will be approved. Rules on registration, licences, lending, tax and fundraising differ by country; check official sources and talk to a qualified accountant or lawyer before you borrow, raise money or sign anything.",
+  "accent": "#1f3a5f",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "business-plan",
+    "business-plan-template",
+    "business-planning",
+    "lean-canvas",
+    "market-sizing",
+    "tam-sam-som",
+    "pitch-deck",
+    "startup",
+    "entrepreneurship",
+    "financial-projections",
+    "sales-forecasting",
+    "break-even-analysis",
+    "go-to-market",
+    "small-business",
+    "competitor-analysis"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I have a business idea. Does it hold together on one page?",
+      "skill": "lean-canvas-builder"
+    },
+    {
+      "problem": "How big is my market, and where do I get numbers I can cite?",
+      "skill": "market-sizing-calculator"
+    },
+    {
+      "problem": "The bank wants a business plan before it will look at my loan.",
+      "skill": "lender-ready-business-plan"
+    },
+    {
+      "problem": "My forecast just grows 10% every month and nobody believes it.",
+      "skill": "sales-forecast-builder"
+    },
+    {
+      "problem": "How much money do I actually need to open?",
+      "skill": "startup-cost-estimate"
+    },
+    {
+      "problem": "My plan is done. Is it ready to send?",
+      "skill": "business-plan-review"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What should a business plan include?",
+      "a": "Most plans cover the business and its owners, the customer and problem, the product, the market with sources, competition, marketing and sales, operations, team, milestones, risks and a financial plan with startup costs, forecast, cash flow and break-even. The order and depth depend on the reader, and if a bank, funder or programme publishes a template, follow theirs."
+    },
+    {
+      "q": "How do you calculate TAM, SAM and SOM?",
+      "a": "Count the buyers who fit your segment in the market you can serve now and multiply by what each spends per year on this kind of solution: that is SAM. Repeat for every segment and region you could ever serve to get TAM. SOM is the share of SAM you can win in a stated period, capped by how many customers your sales and delivery can handle, and every input needs a source and year or an assumption label."
+    },
+    {
+      "q": "What is a lean canvas?",
+      "a": "A lean canvas is a one-page business model with nine boxes: problem, customer segments, unique value proposition, solution, channels, revenue streams, cost structure, key metrics and unfair advantage. It is adapted from the Business Model Canvas and is meant for testing a new idea quickly, so each box should be marked as known, believed or guessed."
+    },
+    {
+      "q": "How do I calculate my break-even point?",
+      "a": "Subtract the variable cost of one unit from its price to get the contribution per unit, then divide fixed costs for the period by that contribution and round up. For example, fixed costs of 2,850 a month and a contribution of 11 per unit give 260 units a month. Include the owner's pay, and for a cash view add loan repayments."
+    },
+    {
+      "q": "How do I make financial projections for a new business?",
+      "a": "Build sales from drivers you can check, such as visitors, conversion and order value, or staff, hours and rate, with a ramp-up from opening and a cap at capacity. Turn them into profit and a separate monthly cash flow, then make low, base and high cases by changing the least certain drivers. Have an accountant review the projections before you use them to borrow or raise money."
+    },
+    {
+      "q": "What do banks look for in a business plan?",
+      "a": "Mainly whether the business can repay the loan from its own cash flow, even if sales come in lower than planned. They also look at how much the owner puts in, the owner's experience and credit history, any security, and how realistic the assumptions are. Each lender sets its own criteria, so ask for its requirements and document list."
+    }
+  ]
+}

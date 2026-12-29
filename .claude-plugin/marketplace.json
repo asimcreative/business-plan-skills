@@ -1,0 +1,16 @@
+{
+  "name": "business-plan-skills",
+  "description": "Writing a business plan, from a lean canvas and TAM SAM SOM market size to startup costs, sales forecasts, break-even and a pitch deck. 19 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "business-plan-skills",
+      "source": "./",
+      "description": "Writing a business plan, from a lean canvas and TAM SAM SOM market size to startup costs, sales forecasts, break-even and a pitch deck. 19 skills.",
+      "category": "productivity"
+    }
+  ]
+}
