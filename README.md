@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/business-plan-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills help you plan and write. They are not financial, legal, tax or investment advice, and no plan or forecast can promise that a business will succeed or that funding will be approved. Rules on registration, licences, lending, tax and fundraising differ by country; check official sources and talk to a qualified accountant or lawyer before you borrow, raise money or sign anything.
 
 ## Install
